@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "768312292248",
+    "firebase_url": "https://pulsecare-2dbd0-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "pulsecare-2dbd0",
+    "storage_bucket": "pulsecare-2dbd0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768312292248:android:8483193bf9793d78e9f1ed",
+        "android_client_info": {
+          "package_name": "com.example.pulsecare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFzYVOfhzDoW6CYn3c4-5-QfiTbY8svqA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
